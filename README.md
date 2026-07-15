@@ -4,19 +4,33 @@
 
 OldTime es un proyecto Full Stack orientado a la compra y venta de relojes vintage y de colección.
 
-En la primera entrega se desarrolló el frontend de la aplicación utilizando HTML, CSS, Bootstrap y JavaScript, implementando la interfaz principal del sitio web.
+En la primera entrega se desarrolló el frontend utilizando HTML, CSS, Bootstrap y JavaScript.
 
-Esta segunda entrega corresponde al desarrollo del backend, donde se implementa la estructura inicial del servidor utilizando Node.js, Express.js y MongoDB, sentando las bases para la gestión de datos y la futura integración con el frontend.
+Esta segunda entrega corresponde al desarrollo del backend, donde se implementa la estructura inicial del servidor utilizando Node.js, Express.js, MongoDB y Mongoose, sentando las bases para la futura integración con el frontend.
 
-### Funcionalidades Principales
+---
+
+## Funcionalidades
 
 - Configuración del servidor con Express.js.
-- Organización del proyecto mediante una arquitectura por carpetas.
-- Preparación de la conexión con MongoDB utilizando Mongoose.
-- Manejo de variables de entorno mediante Dotenv.
-- Modelo inicial de Usuario.
+- Organización del proyecto mediante arquitectura por carpetas.
+- Configuración de variables de entorno con Dotenv.
+- Preparación de la conexión con MongoDB Atlas mediante Mongoose.
+- Modelo de Usuario.
+- Modelo de Producto.
 - Endpoint de prueba para verificar el funcionamiento del servidor.
-- Base preparada para la futura integración con el frontend desarrollado en la primera entrega.
+- Base preparada para futuras rutas, controladores e integración con el frontend.
+
+---
+
+## Tecnologías utilizadas
+
+- Node.js
+- Express.js
+- MongoDB Atlas
+- Mongoose
+- Dotenv
+- pnpm
 
 ---
 
@@ -24,73 +38,72 @@ Esta segunda entrega corresponde al desarrollo del backend, donde se implementa 
 
 **Emmanuel Rodríguez Delgado**
 
-**Rol:** Estudiante de Desarrollador Full Stack.
+**Rol:** Estudiante de Desarrollo Full Stack.
 
 ---
 
-## Requisitos Previos
-
-Antes de ejecutar el proyecto es necesario tener instalado:
+## Requisitos
 
 - Node.js
 - pnpm
-- MongoDB.
 
 ---
 
-## Instrucciones de Instalación y Ejecución
+## Instalación
 
-### 1. Clonar el repositorio
+### Clonar el repositorio
 
 ```bash
 git clone URL_DEL_REPOSITORIO
 ```
 
-### 2. Ingresar a la carpeta del proyecto
+### Entrar a la carpeta
 
 ```bash
 cd oldtime-backend
 ```
 
-### 3. Instalar las dependencias
+### Instalar dependencias
 
 ```bash
 pnpm install
 ```
 
-### 4. Configurar el archivo `.env`
+### Configurar variables de entorno
 
 ```env
 PORT=3000
 URI_MONGO=tu_cadena_de_conexion
 ```
 
-### 5. Ejecutar el servidor
+### Ejecutar
+
+```bash
+pnpm dev
+```
+
+o
 
 ```bash
 pnpm start
 ```
 
-Si la configuración es correcta, el servidor iniciará en:
+---
 
-```
-http://localhost:3000
-```
+## Estado del proyecto
+
+🚧 **Proyecto en desarrollo.**
+
+Actualmente se encuentra implementada la estructura base del backend utilizando Express.js, la organización por carpetas, los modelos de Usuario y Producto, el manejo de variables de entorno y la configuración para la conexión con MongoDB Atlas.
+
+**Nota:** Durante el desarrollo del proyecto se presentó un inconveniente con la conexión a MongoDB Atlas (`querySrv ECONNREFUSED`), situación que también fue reportada por otros estudiantes del bootcamp. Se encontró una solución alternativa propuesta durante la clase, pero se decidió mantener la implementación original mientras el instructor revisa el comportamiento de la conexión.
 
 ---
 
-## Estado del Proyecto
+## Contacto
 
-🚧 **En desarrollo.**
+**GitHub:**
 
-Esta entrega corresponde a la implementación inicial del backend del proyecto **OldTime**. Actualmente se encuentra desarrollada la estructura base del servidor con Express.js, la organización del proyecto mediante una arquitectura por carpetas, la configuración de variables de entorno, el modelo inicial de Usuario y la preparación para la conexión con MongoDB.
+https://github.com/EmmanuelDelgado7
 
----
-
-## Información de Contacto
-
-**Autor:** Emmanuel Rodríguez Delgado
-
-**GitHub:** https://github.com/EmmanuelDelgado7
-
-**Proyecto académico desarrollado como parte del Bootcamp de Desarrollo Full Stack.**
+Proyecto académico desarrollado como parte del Bootcamp de Desarrollo Full Stack.
